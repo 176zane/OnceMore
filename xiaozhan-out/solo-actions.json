@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {"id":"menu","name":"进入更多玩法","scene":"feed","canvas_point":{"x":0.41,"y":0.81},"gesture":{"type":"tap"},"expect":{"scene":"detail"}},
+    {"id":"solo","name":"开启单人挑战","scene":"detail","canvas_point":{"x":0.5,"y":0.82},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.32,"y":0.33,"width":0.36,"height":0.06,"min_fraction":0.45}}},
+    {"id":"sound","name":"开启落水和溢出音效","scene":"detail","canvas_point":{"x":0.705,"y":0.898},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.67,"y":0.879,"width":0.069,"height":0.04,"min_fraction":0.35}}},
+    {"id":"rise","name":"长按不关水，水面升向杯沿","scene":"detail","canvas_point":{"x":0.49,"y":0.62},"gesture":{"type":"hold","duration_ms":4000},"expect":{"region_change":{"x":0.38,"y":0.551,"width":0.24,"height":0.033,"min_fraction":0.12}}},
+    {"id":"bulge","name":"继续接水，杯沿鼓起","scene":"detail","canvas_point":{"x":0.49,"y":0.62},"gesture":{"type":"hold","duration_ms":4000},"expect":{"region_change":{"x":0.38,"y":0.514,"width":0.24,"height":0.046,"min_fraction":0.14}}},
+    {"id":"lose","name":"不关水直至结算标题出现","scene":"detail","canvas_point":{"x":0.49,"y":0.62},"gesture":{"type":"hold","duration_ms":4000},"expect":{"region_change":{"x":0.18,"y":0.137,"width":0.64,"height":0.045,"min_fraction":0.24}}},
+    {"id":"retry","name":"不服再来，恢复洗碗挑战标题","scene":"detail","canvas_point":{"x":0.5,"y":0.764},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.18,"y":0.137,"width":0.64,"height":0.045,"min_fraction":0.24}}},
+    {"id":"stop","name":"重开后点停水","scene":"detail","canvas_point":{"x":0.5,"y":0.764},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.315,"y":0.742,"width":0.37,"height":0.043,"min_fraction":0.23}}}
+  ]
+}

@@ -1,0 +1,1488 @@
+{
+ "ok": true,
+ "report": {
+  "acceptance": {
+   "animation_frame_observed": true,
+   "detail_delivered": true,
+   "detail_requested": true,
+   "entry_started": true,
+   "gameplay": "requires-playtest",
+   "iframe_loaded": true,
+   "screen_painted": true
+  },
+  "build": {
+   "adapter": "javascript-modules-v1",
+   "container_events": [
+    {
+     "event": "sceneChange",
+     "path": "game.js"
+    }
+   ],
+   "engine": "JavaScript / Canvas",
+   "entry": "game.js",
+   "language_compatibility": {
+    "code_sha256": "6517376c1e031c8a25416895151bb5a4a5645c1574596b65266f44c1f8df7796",
+    "device_validation": "not_verified",
+    "findings": [],
+    "limitations": [
+     "动态参数及间接调用不能由静态检查完全确定",
+     "带 catch 的构造器调用仅标记待验证，不证明降级有效",
+     "仅检查已登记的语言差异，不替代真机验收"
+    ],
+    "policy_version": 1,
+    "profile": "douyin-portable-js-v1",
+    "status": "passed"
+   },
+   "mode": "adapted-package",
+   "module_count": 7,
+   "patches": [
+    {
+     "path": "dy-web-chunks/chunk-Z5MR6DOY.js",
+     "rule": "route-sdk-and-global-calls"
+    },
+    {
+     "path": "dy-web-chunks/index.js",
+     "rule": "route-sdk-and-global-calls"
+    }
+   ],
+   "sdk_references": [],
+   "source_hash": "bca1aca2bb27cc0fcacf23849cf11e68a9bb967dc85a101b3e66be43e524e39d",
+   "warnings": [
+    "未声明 webPreview.assetRoots；保留包内全部资源和相对路径，不假设资源目录名为 assets。",
+    "Web 预览禁止互动内容发起网络请求，请使用包内资源。"
+   ],
+   "web_overrides": null
+  },
+  "calls": [
+   "[Web 适配] bootstrap → 浏览器平台适配已加载；操作日志见控制台，最近记录见 window.webPlatform.logs {}",
+   "[Web 适配] configuration → 按标准配置初始化浏览器平台 {\"entry\":\"game.js\",\"orientation\":\"portrait\",\"assetRoots\":[]}",
+   "[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":761,\"screenWidth\":390,\"screenHeight\":761,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":12,\"top\":116,\"right\":378,\"bottom\":668,\"width\":366,\"height\":552},\"avoidAreas\":[{\"left\":329,\"top\":356,\"right\":390,\"bottom\":658,\"width\":61,\"height\":302}]}",
+   "[Web 适配] onShow → 注册浏览器事件监听 {}",
+   "[Web 适配] onHide → 注册浏览器事件监听 {}",
+   "[Web 适配] reportScene → 记录启动通知（仅本地） {\"costTime\":0,\"iframeElapsedMs\":23}",
+   "[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":true}",
+   "[Web 适配] createImage → new window.Image {}",
+   "[Web 适配] getLaunchOptionsSync → new URL(window.location.href).searchParams {\"query\":{\"safeArea\":\"{\\\"safeArea\\\":{\\\"left\\\":12,\\\"top\\\":116,\\\"right\\\":378,\\\"bottom\\\":668,\\\"width\\\":366,\\\"height\\\":552},\\\"avoidAreas\\\":[{\\\"left\\\":329,\\\"top\\\":356,\\\"right\\\":390,\\\"bottom\\\":658,\\\"width\\\":61,\\\"height\\\":302}]}\"}}",
+   "[Web 适配] onTouchStart → canvas.addEventListener {\"eventName\":\"pointerdown\"}",
+   "[Web 适配] onTouchMove → canvas.addEventListener {\"eventName\":\"pointermove\"}",
+   "[Web 适配] onTouchEnd → canvas.addEventListener {\"eventName\":\"pointerup\"}",
+   "[Web 适配] onTouchCancel → canvas.addEventListener {\"eventName\":\"pointercancel\"}",
+   "[Web 适配] onWindowResize → 注册浏览器事件监听 {}",
+   "[Web 适配] setPreferredFramesPerSecond → 浏览器按显示器刷新率调度，指定帧率不生效 {\"requestedFps\":60}",
+   "[Web 适配] ready → JS 入口执行完成",
+   "[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":false}",
+   "[Web 适配] archive.get → 本地模拟云档为空 {\"itemId\":\"web-preview:testappId\"}",
+   "[Web 适配] loadSubpackage → 使用已发布的本地分包资源 {\"name\":\"detail\"}",
+   "[Web 适配] loadFont → 同步返回已加载的包内字体名 {\"path\":\"fonts/NotoSansSC-Subset.ttf\",\"loaded\":false}",
+   "[Web 适配] createInnerAudioContext → document.createElement(\"audio\") {}",
+   "[Web 适配] audio.src → 加载媒体 URL {\"url\":\"assets/drop.mp3\"}",
+   "[Web 适配] audio.seek → 设置 HTMLMediaElement.currentTime {\"time\":0}",
+   "[Web 适配] audio.play → HTMLAudioElement.play {\"src\":\"http://127.0.0.1:59203/__games/39570aa2-50d3-49f4-87a0-3c57b61c6314/assets/drop.mp3\"}",
+   "[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":12,\"top\":116,\"right\":378,\"bottom\":668,\"width\":366,\"height\":552},\"avoidAreas\":[{\"left\":329,\"top\":356,\"right\":390,\"bottom\":658,\"width\":61,\"height\":302}]}",
+   "[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}",
+   "[Web 适配] audio.stop → 暂停并重置媒体进度 {}",
+   "[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":761,\"screenWidth\":390,\"screenHeight\":761,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}"
+  ],
+  "compatibility": [
+   {
+    "api": "reportScene",
+    "reason": "记录启动通知（仅本地）",
+    "status": "limited"
+   },
+   {
+    "api": "setPreferredFramesPerSecond",
+    "reason": "浏览器按显示器刷新率调度，指定帧率不生效",
+    "status": "limited"
+   },
+   {
+    "api": "archive.get",
+    "reason": "本地模拟云档为空",
+    "status": "limited"
+   },
+   {
+    "api": "feed.input",
+    "reason": "Feed 短点击确认后补发配对的按下与结束事件，补发事件的 isTrusted 为 false。",
+    "status": "limited"
+   }
+  ],
+  "environment": {
+   "api_policy_version": 4,
+   "device_validation": "not_verified",
+   "kind": "browser-simulator",
+   "language_policy_version": 1,
+   "language_profile": "douyin-portable-js-v1",
+   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "errors": [],
+  "first_frame_ms": 163,
+  "first_playable_frame_ms": 146,
+  "omitted_steps": 0,
+  "playable_to_7001_ms": -123,
+  "preview_feed_card_presented_ms": 68,
+  "runtime_performance": {
+   "schema_version": 1,
+   "source": "simulator_runtime_log",
+   "identity": "unverified",
+   "events": [
+    {
+     "schema_version": 1,
+     "event": "runtime_boot",
+     "start": "runtime_boot",
+     "clock": "wall",
+     "elapsed_ms": 0,
+     "at_unix_ms": 1798186959889
+    },
+    {
+     "schema_version": 1,
+     "event": "runtime_start_returned",
+     "start": "runtime_boot",
+     "clock": "wall",
+     "elapsed_ms": 2,
+     "at_unix_ms": 1798186959891
+    },
+    {
+     "schema_version": 1,
+     "event": "runtime_boot",
+     "start": "runtime_boot",
+     "clock": "wall",
+     "elapsed_ms": 0,
+     "at_unix_ms": 1798186959895
+    },
+    {
+     "schema_version": 1,
+     "event": "runtime_start_returned",
+     "start": "runtime_boot",
+     "clock": "wall",
+     "elapsed_ms": 16,
+     "at_unix_ms": 1798186959911
+    },
+    {
+     "schema_version": 1,
+     "event": "first_draw_call",
+     "start": "runtime_boot",
+     "clock": "wall",
+     "elapsed_ms": 99,
+     "at_unix_ms": 1798186959994
+    },
+    {
+     "schema_version": 1,
+     "event": "ready_callback",
+     "start": "runtime_boot",
+     "clock": "wall",
+     "elapsed_ms": 123,
+     "at_unix_ms": 1798186960018
+    }
+   ],
+   "incidents": [],
+   "omitted_incidents": 0,
+   "omitted_events": 0,
+   "unavailable": {
+    "anr": "目标进程日志不能覆盖系统 ANR 记录",
+    "battery_current": "未请求或未提供设备电池电流",
+    "battery_state": "未请求或未提供设备电池状态",
+    "battery_voltage": "未请求或未提供设备电池电压",
+    "cpu_series": "未请求或未提供 Android 进程 CPU 时序",
+    "cpu_usage": "未提供 Android 进程和系统 CPU 快照",
+    "devfreq": "未请求或未提供设备频率采样",
+    "frame_rate": "整屏呈现帧率未接入；选定 Surface 数据见 surface",
+    "gpu_usage": "未请求或未提供 Android KGSL GPU 采样",
+    "host_feed_presented": "宿主出卡事件未接入",
+    "input_dispatch": "未采集到 H5 输入派发事件",
+    "input_to_visual_feedback": "触摸和呈现事件未接入",
+    "java_fatal_log": "未完整采集 Android 目标进程 Java 致命异常日志",
+    "memory": "未请求或未提供 Android 进程内存",
+    "memory_breakdown": "未请求或未提供 Android 进程内存分类",
+    "native_crash": "目标进程日志不能覆盖系统原生崩溃记录",
+    "raf_callback_interval": "未采集到 H5 动画帧回调间隔",
+    "screen_presented": "首次屏幕实际出画事件未接入",
+    "surface_present_rate": "未请求或未提供 Android Surface 呈现采样",
+    "thermal_state": "未请求或未提供设备热状态"
+   }
+  },
+  "scene_7001_count": 1,
+  "scene_7001_mode": "explicit",
+  "scene_7001_ms": 23,
+  "scene_7001_to_preview_feed_card_ms": 45,
+  "screen_painted": true,
+  "started": true,
+  "steps": [
+   {
+    "at": "2026-12-25T08:22:39.162Z",
+    "label": "下载互动内容包",
+    "phase": "input"
+   },
+   {
+    "at": "2026-12-25T08:22:39.198Z",
+    "label": "下载完成，耗时 35 ms",
+    "phase": "timing"
+   },
+   {
+    "at": "2026-12-25T08:22:39.198Z",
+    "label": "正在解析互动内容包",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.229Z",
+    "label": "校验 ZIP 与输入指纹",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.233Z",
+    "label": "解压 ZIP",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.249Z",
+    "label": "解压完成，耗时 16 ms",
+    "phase": "timing"
+   },
+   {
+    "at": "2026-12-25T08:22:39.249Z",
+    "label": "识别引擎与项目配置",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.458Z",
+    "label": "解析本地模块、资源和平台调用",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.495Z",
+    "label": "编译模块 1/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.500Z",
+    "label": "编译模块 2/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.526Z",
+    "label": "编译模块 3/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.559Z",
+    "label": "编译模块 4/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.566Z",
+    "label": "编译模块 5/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.617Z",
+    "label": "编译模块 6/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.772Z",
+    "label": "编译模块 7/7",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.772Z",
+    "label": "生成 Web 入口",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.775Z",
+    "label": "编译完成，耗时 527 ms",
+    "phase": "timing"
+   },
+   {
+    "at": "2026-12-25T08:22:39.775Z",
+    "label": "生成文件已就绪",
+    "phase": "compiling"
+   },
+   {
+    "at": "2026-12-25T08:22:39.776Z",
+    "label": "正在发布预览资源",
+    "phase": "publishing"
+   },
+   {
+    "at": "2026-12-25T08:22:39.871Z",
+    "label": "正在打开互动",
+    "phase": "loading"
+   },
+   {
+    "at": "2026-12-25T08:22:39.872Z",
+    "label": "iframe 开始加载",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:39.913Z",
+    "label": "收到互动内容入口就绪信号",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:39.913Z",
+    "label": "iframe 文档已加载",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:40.055Z",
+    "label": "观察到首个动画帧回调",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:40.108Z",
+    "label": "屏幕画布画出了内容",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:46.095Z",
+    "label": "请求进入详情",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:46.109Z",
+    "label": "详情事件已调用互动内容监听器",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:46.113Z",
+    "label": "Web 容器尺寸变为 390×844",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:48.536Z",
+    "label": "Web 容器尺寸变为 390×761",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:49.160Z",
+    "label": "请求进入详情",
+    "phase": "runtime"
+   },
+   {
+    "at": "2026-12-25T08:22:49.181Z",
+    "label": "Web 容器尺寸变为 390×844",
+    "phase": "runtime"
+   }
+  ],
+  "unsupported_api": [],
+  "viewport_resizes": [
+   {
+    "adapter": "browser",
+    "adapter_applied": false,
+    "canvas": {
+     "height": 844,
+     "width": 390
+    },
+    "canvas_size_changed": true,
+    "frame": "unconfirmed",
+    "from": {
+     "dpr": 1,
+     "height": 761,
+     "width": 390
+    },
+    "scene": "landing",
+    "sequence": 1,
+    "to": {
+     "dpr": 1,
+     "height": 844,
+     "width": 390
+    }
+   },
+   {
+    "adapter": "browser",
+    "adapter_applied": false,
+    "canvas": {
+     "height": 761,
+     "width": 390
+    },
+    "canvas_size_changed": true,
+    "frame": "unconfirmed",
+    "from": {
+     "dpr": 1,
+     "height": 844,
+     "width": 390
+    },
+    "scene": "feed",
+    "sequence": 2,
+    "to": {
+     "dpr": 1,
+     "height": 761,
+     "width": 390
+    }
+   },
+   {
+    "adapter": "browser",
+    "adapter_applied": false,
+    "canvas": {
+     "height": 844,
+     "width": 390
+    },
+    "canvas_size_changed": true,
+    "frame": "unconfirmed",
+    "from": {
+     "dpr": 1,
+     "height": 761,
+     "width": 390
+    },
+    "scene": "landing",
+    "sequence": 3,
+    "to": {
+     "dpr": 1,
+     "height": 844,
+     "width": 390
+    }
+   }
+  ],
+  "warnings": []
+ },
+ "warnings": null,
+ "selftest": {
+  "environment": {
+   "api_policy_version": 4,
+   "browser": "Chrome/159.0.8154.113",
+   "device_validation": "not_verified",
+   "js_version": "15.9.128.73",
+   "kind": "headless-browser-simulator",
+   "language_policy_version": 1,
+   "language_profile": "douyin-portable-js-v1",
+   "policy_sha256": "671cd6fa09b4c7151dcf8a7edfdc9faf4cdfb3a36d246c8ba4badae5eac968d1",
+   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "stability": "passed",
+  "observation_ms": 1500,
+  "cli_version": "1.3.0",
+  "cli_commit": "3fc411d",
+  "finished_at": "2026-12-25T08:22:50Z",
+  "startup": "passed",
+  "round_trip": "passed",
+  "actions": "passed",
+  "scenes": [
+   {
+    "scene": "detail",
+    "before": {
+     "width": 390,
+     "height": 761
+    },
+    "viewport": {
+     "width": 390,
+     "height": 844
+    },
+    "canvas": {
+     "width": 390,
+     "height": 844
+    },
+    "listener_called": true,
+    "frame": "observed",
+    "visual": {
+     "scene": "detail",
+     "non_black_ratio": 1,
+     "center_non_black_ratio": 1,
+     "luma_mean": 176.4,
+     "luma_std": 71.1,
+     "effective_pixel_ratio": 1
+    }
+   },
+   {
+    "scene": "feed",
+    "before": {
+     "width": 390,
+     "height": 844
+    },
+    "viewport": {
+     "width": 390,
+     "height": 761
+    },
+    "canvas": {
+     "width": 390,
+     "height": 761
+    },
+    "listener_called": true,
+    "frame": "observed",
+    "visual": {
+     "scene": "feed-return",
+     "non_black_ratio": 0.996,
+     "center_non_black_ratio": 0.992,
+     "luma_mean": 158.7,
+     "luma_std": 54.5,
+     "effective_pixel_ratio": 1
+    }
+   },
+   {
+    "scene": "detail",
+    "before": {
+     "width": 390,
+     "height": 761
+    },
+    "viewport": {
+     "width": 390,
+     "height": 844
+    },
+    "canvas": {
+     "width": 390,
+     "height": 844
+    },
+    "listener_called": true,
+    "frame": "observed",
+    "visual": {
+     "scene": "reenter-detail",
+     "non_black_ratio": 1,
+     "center_non_black_ratio": 1,
+     "luma_mean": 176.8,
+     "luma_std": 70.7,
+     "effective_pixel_ratio": 1
+    }
+   }
+  ],
+  "steps": [
+   {
+    "id": "feed-sound",
+    "name": "开声",
+    "scene": "feed",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 671.884921875,
+     "y": 626.2120642089844
+    },
+    "observed": {
+     "region_change_fraction": 0.8785714285714286
+    }
+   },
+   {
+    "id": "feed-stop",
+    "name": "关水等待水滴",
+    "scene": "feed",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 599.9921875,
+     "y": 527.6348193359376
+    },
+    "observed": {
+     "region_change_fraction": 0.9073809523809524
+    }
+   },
+   {
+    "id": "more",
+    "name": "更多玩法打开详情菜单",
+    "scene": "feed",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 565.01734375,
+     "y": 626.2120642089844
+    },
+    "observed": {
+     "scene_after": "detail"
+    }
+   },
+   {
+    "id": "duo",
+    "name": "选双人",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 677.7140625,
+     "y": 310.5516415405273
+    },
+    "observed": {
+     "region_change_fraction": 1
+    }
+   },
+   {
+    "id": "task",
+    "name": "选倒垃圾",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 677.7140625,
+     "y": 535.9371061401367
+    },
+    "observed": {
+     "region_change_fraction": 1
+    }
+   },
+   {
+    "id": "start",
+    "name": "双人开局",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 599.9921875,
+     "y": 701.6122424316405
+    },
+    "observed": {
+     "region_change_fraction": 0.895
+    }
+   },
+   {
+    "id": "duo-stop",
+    "name": "双人关水",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 599.9921875,
+     "y": 655.3577627563477
+    },
+    "observed": {
+     "region_change_fraction": 0.9120370370370371
+    }
+   },
+   {
+    "id": "mute",
+    "name": "暂停音效",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 679.657109375,
+     "y": 767.2095045166016
+    },
+    "observed": {
+     "region_change_fraction": 0.8664421997755332
+    }
+   },
+   {
+    "id": "reopen",
+    "name": "详情更多玩法",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 561.13125,
+     "y": 767.2095045166016
+    },
+    "observed": {
+     "region_change_fraction": 0.8958571428571429
+    }
+   },
+   {
+    "id": "close",
+    "name": "关闭菜单继续",
+    "scene": "detail",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 734.062421875,
+     "y": 224.77060650634766
+    },
+    "observed": {
+     "region_change_fraction": 0.901
+    }
+   },
+   {
+    "id": "return",
+    "name": "返回后再进详情",
+    "scene": "feed-return",
+    "status": "passed",
+    "stage": "complete",
+    "locator": "canvas_point",
+    "dispatch": "sent",
+    "sent_events": 2,
+    "point": {
+     "x": 565.01734375,
+     "y": 626.2120642089844
+    },
+    "observed": {
+     "scene_after": "detail"
+    }
+   }
+  ],
+  "visuals": [
+   {
+    "scene": "feed",
+    "non_black_ratio": 0.996,
+    "center_non_black_ratio": 0.992,
+    "luma_mean": 157.6,
+    "luma_std": 54.4,
+    "effective_pixel_ratio": 1
+   },
+   {
+    "scene": "detail",
+    "non_black_ratio": 1,
+    "center_non_black_ratio": 1,
+    "luma_mean": 176.4,
+    "luma_std": 71.1,
+    "effective_pixel_ratio": 1
+   },
+   {
+    "scene": "feed-return",
+    "non_black_ratio": 0.996,
+    "center_non_black_ratio": 0.992,
+    "luma_mean": 158.7,
+    "luma_std": 54.5,
+    "effective_pixel_ratio": 1
+   },
+   {
+    "scene": "reenter-detail",
+    "non_black_ratio": 1,
+    "center_non_black_ratio": 1,
+    "luma_mean": 176.8,
+    "luma_std": 70.7,
+    "effective_pixel_ratio": 1
+   }
+  ],
+  "dpr_visual_checks": [
+   {
+    "stage": "feed-init",
+    "dpr1_image": "dpr-1-feed-init-27909946.png",
+    "dpr2_image": "dpr-2-feed-init-804493909.png",
+    "mean_diff": 0.0012,
+    "dpr_layout_mismatch": false
+   },
+   {
+    "stage": "detail",
+    "dpr1_image": "dpr-1-detail-3474072243.png",
+    "dpr2_image": "dpr-2-detail-1490982417.png",
+    "mean_diff": 0.0009,
+    "dpr_layout_mismatch": false
+   },
+   {
+    "stage": "feed-return",
+    "dpr1_image": "dpr-1-feed-return-52803964.png",
+    "dpr2_image": "dpr-2-feed-return-4090063505.png",
+    "mean_diff": 0.0011,
+    "dpr_layout_mismatch": false
+   },
+   {
+    "stage": "reenter-detail",
+    "dpr1_image": "dpr-1-reenter-detail-116319030.png",
+    "dpr2_image": "dpr-2-reenter-detail-3628691514.png",
+    "mean_diff": 0.001,
+    "dpr_layout_mismatch": false
+   }
+  ],
+  "evidence": [
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-feed-init-27909946.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-feed-first-screen.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-01-3086612648.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-02-2572868880.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-03-3277420052.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-detail-3474072243.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-04-2552100153.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-05-476269788.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-06-304952845.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-07-2834430221.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-08-734980579.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-09-3662553556.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-10-4039114716.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-feed-return-52803964.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-11-3037791780.png",
+   "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-reenter-detail-116319030.png"
+  ],
+  "pixel_ratio_runs": [
+   {
+    "environment": {
+     "api_policy_version": 4,
+     "browser": "Chrome/159.0.8154.113",
+     "device_validation": "not_verified",
+     "js_version": "15.9.128.73",
+     "kind": "headless-browser-simulator",
+     "language_policy_version": 1,
+     "language_profile": "douyin-portable-js-v1",
+     "policy_sha256": "671cd6fa09b4c7151dcf8a7edfdc9faf4cdfb3a36d246c8ba4badae5eac968d1",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+    },
+    "stability": "passed",
+    "observation_ms": 1500,
+    "cli_version": "1.3.0",
+    "cli_commit": "3fc411d",
+    "finished_at": "2026-12-25T08:22:50Z",
+    "device_pixel_ratio": 1,
+    "startup": "passed",
+    "round_trip": "passed",
+    "actions": "passed",
+    "scenes": [
+     {
+      "scene": "detail",
+      "before": {
+       "width": 390,
+       "height": 761
+      },
+      "viewport": {
+       "width": 390,
+       "height": 844
+      },
+      "canvas": {
+       "width": 390,
+       "height": 844
+      },
+      "listener_called": true,
+      "frame": "observed",
+      "visual": {
+       "scene": "detail",
+       "non_black_ratio": 1,
+       "center_non_black_ratio": 1,
+       "luma_mean": 176.4,
+       "luma_std": 71.1,
+       "effective_pixel_ratio": 1
+      }
+     },
+     {
+      "scene": "feed",
+      "before": {
+       "width": 390,
+       "height": 844
+      },
+      "viewport": {
+       "width": 390,
+       "height": 761
+      },
+      "canvas": {
+       "width": 390,
+       "height": 761
+      },
+      "listener_called": true,
+      "frame": "observed",
+      "visual": {
+       "scene": "feed-return",
+       "non_black_ratio": 0.996,
+       "center_non_black_ratio": 0.992,
+       "luma_mean": 158.7,
+       "luma_std": 54.5,
+       "effective_pixel_ratio": 1
+      }
+     },
+     {
+      "scene": "detail",
+      "before": {
+       "width": 390,
+       "height": 761
+      },
+      "viewport": {
+       "width": 390,
+       "height": 844
+      },
+      "canvas": {
+       "width": 390,
+       "height": 844
+      },
+      "listener_called": true,
+      "frame": "observed",
+      "visual": {
+       "scene": "reenter-detail",
+       "non_black_ratio": 1,
+       "center_non_black_ratio": 1,
+       "luma_mean": 176.8,
+       "luma_std": 70.7,
+       "effective_pixel_ratio": 1
+      }
+     }
+    ],
+    "steps": [
+     {
+      "id": "feed-sound",
+      "name": "开声",
+      "scene": "feed",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 671.884921875,
+       "y": 626.2120642089844
+      },
+      "observed": {
+       "region_change_fraction": 0.8785714285714286
+      }
+     },
+     {
+      "id": "feed-stop",
+      "name": "关水等待水滴",
+      "scene": "feed",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 599.9921875,
+       "y": 527.6348193359376
+      },
+      "observed": {
+       "region_change_fraction": 0.9073809523809524
+      }
+     },
+     {
+      "id": "more",
+      "name": "更多玩法打开详情菜单",
+      "scene": "feed",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 565.01734375,
+       "y": 626.2120642089844
+      },
+      "observed": {
+       "scene_after": "detail"
+      }
+     },
+     {
+      "id": "duo",
+      "name": "选双人",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 677.7140625,
+       "y": 310.5516415405273
+      },
+      "observed": {
+       "region_change_fraction": 1
+      }
+     },
+     {
+      "id": "task",
+      "name": "选倒垃圾",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 677.7140625,
+       "y": 535.9371061401367
+      },
+      "observed": {
+       "region_change_fraction": 1
+      }
+     },
+     {
+      "id": "start",
+      "name": "双人开局",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 599.9921875,
+       "y": 701.6122424316405
+      },
+      "observed": {
+       "region_change_fraction": 0.895
+      }
+     },
+     {
+      "id": "duo-stop",
+      "name": "双人关水",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 599.9921875,
+       "y": 655.3577627563477
+      },
+      "observed": {
+       "region_change_fraction": 0.9120370370370371
+      }
+     },
+     {
+      "id": "mute",
+      "name": "暂停音效",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 679.657109375,
+       "y": 767.2095045166016
+      },
+      "observed": {
+       "region_change_fraction": 0.8664421997755332
+      }
+     },
+     {
+      "id": "reopen",
+      "name": "详情更多玩法",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 561.13125,
+       "y": 767.2095045166016
+      },
+      "observed": {
+       "region_change_fraction": 0.8958571428571429
+      }
+     },
+     {
+      "id": "close",
+      "name": "关闭菜单继续",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 734.062421875,
+       "y": 224.77060650634766
+      },
+      "observed": {
+       "region_change_fraction": 0.901
+      }
+     },
+     {
+      "id": "return",
+      "name": "返回后再进详情",
+      "scene": "feed-return",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 565.01734375,
+       "y": 626.2120642089844
+      },
+      "observed": {
+       "scene_after": "detail"
+      }
+     }
+    ],
+    "visuals": [
+     {
+      "scene": "feed",
+      "non_black_ratio": 0.996,
+      "center_non_black_ratio": 0.992,
+      "luma_mean": 157.6,
+      "luma_std": 54.4,
+      "effective_pixel_ratio": 1
+     },
+     {
+      "scene": "detail",
+      "non_black_ratio": 1,
+      "center_non_black_ratio": 1,
+      "luma_mean": 176.4,
+      "luma_std": 71.1,
+      "effective_pixel_ratio": 1
+     },
+     {
+      "scene": "feed-return",
+      "non_black_ratio": 0.996,
+      "center_non_black_ratio": 0.992,
+      "luma_mean": 158.7,
+      "luma_std": 54.5,
+      "effective_pixel_ratio": 1
+     },
+     {
+      "scene": "reenter-detail",
+      "non_black_ratio": 1,
+      "center_non_black_ratio": 1,
+      "luma_mean": 176.8,
+      "luma_std": 70.7,
+      "effective_pixel_ratio": 1
+     }
+    ],
+    "evidence": [
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-feed-init-27909946.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-feed-first-screen.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-01-3086612648.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-02-2572868880.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-03-3277420052.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-detail-3474072243.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-04-2552100153.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-05-476269788.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-06-304952845.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-07-2834430221.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-08-734980579.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-09-3662553556.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-10-4039114716.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-feed-return-52803964.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-action-11-3037791780.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-1-reenter-detail-116319030.png"
+    ]
+   },
+   {
+    "environment": {
+     "api_policy_version": 4,
+     "browser": "Chrome/159.0.8154.113",
+     "device_validation": "not_verified",
+     "js_version": "15.9.128.73",
+     "kind": "headless-browser-simulator",
+     "language_policy_version": 1,
+     "language_profile": "douyin-portable-js-v1",
+     "policy_sha256": "671cd6fa09b4c7151dcf8a7edfdc9faf4cdfb3a36d246c8ba4badae5eac968d1",
+     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+    },
+    "stability": "passed",
+    "observation_ms": 1500,
+    "cli_version": "1.3.0",
+    "cli_commit": "3fc411d",
+    "finished_at": "2026-12-25T08:23:05Z",
+    "device_pixel_ratio": 2,
+    "startup": "passed",
+    "round_trip": "passed",
+    "actions": "passed",
+    "scenes": [
+     {
+      "scene": "detail",
+      "before": {
+       "width": 390,
+       "height": 761
+      },
+      "viewport": {
+       "width": 390,
+       "height": 844
+      },
+      "canvas": {
+       "width": 780,
+       "height": 1688
+      },
+      "listener_called": true,
+      "frame": "observed",
+      "visual": {
+       "scene": "detail",
+       "non_black_ratio": 1,
+       "center_non_black_ratio": 1,
+       "luma_mean": 176.1,
+       "luma_std": 72,
+       "effective_pixel_ratio": 2
+      }
+     },
+     {
+      "scene": "feed",
+      "before": {
+       "width": 390,
+       "height": 844
+      },
+      "viewport": {
+       "width": 390,
+       "height": 761
+      },
+      "canvas": {
+       "width": 780,
+       "height": 1522
+      },
+      "listener_called": true,
+      "frame": "observed",
+      "visual": {
+       "scene": "feed-return",
+       "non_black_ratio": 0.994,
+       "center_non_black_ratio": 0.989,
+       "luma_mean": 158.3,
+       "luma_std": 55.3,
+       "effective_pixel_ratio": 2
+      }
+     },
+     {
+      "scene": "detail",
+      "before": {
+       "width": 390,
+       "height": 761
+      },
+      "viewport": {
+       "width": 390,
+       "height": 844
+      },
+      "canvas": {
+       "width": 780,
+       "height": 1688
+      },
+      "listener_called": true,
+      "frame": "observed",
+      "visual": {
+       "scene": "reenter-detail",
+       "non_black_ratio": 1,
+       "center_non_black_ratio": 1,
+       "luma_mean": 176.6,
+       "luma_std": 71.7,
+       "effective_pixel_ratio": 2
+      }
+     }
+    ],
+    "steps": [
+     {
+      "id": "feed-sound",
+      "name": "开声",
+      "scene": "feed",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 671.884921875,
+       "y": 626.2120642089844
+      },
+      "observed": {
+       "region_change_fraction": 0.8714285714285714
+      }
+     },
+     {
+      "id": "feed-stop",
+      "name": "关水等待水滴",
+      "scene": "feed",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 599.9921875,
+       "y": 527.6348193359376
+      },
+      "observed": {
+       "region_change_fraction": 0.8971428571428571
+      }
+     },
+     {
+      "id": "more",
+      "name": "更多玩法打开详情菜单",
+      "scene": "feed",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 565.01734375,
+       "y": 626.2120642089844
+      },
+      "observed": {
+       "scene_after": "detail"
+      }
+     },
+     {
+      "id": "duo",
+      "name": "选双人",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 677.7140625,
+       "y": 310.5516415405273
+      },
+      "observed": {
+       "region_change_fraction": 1
+      }
+     },
+     {
+      "id": "task",
+      "name": "选倒垃圾",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 677.7140625,
+       "y": 535.9371061401367
+      },
+      "observed": {
+       "region_change_fraction": 1
+      }
+     },
+     {
+      "id": "start",
+      "name": "双人开局",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 599.9921875,
+       "y": 701.6122424316405
+      },
+      "observed": {
+       "region_change_fraction": 0.8931428571428571
+      }
+     },
+     {
+      "id": "duo-stop",
+      "name": "双人关水",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 599.9921875,
+       "y": 655.3577627563477
+      },
+      "observed": {
+       "region_change_fraction": 0.8975694444444444
+      }
+     },
+     {
+      "id": "mute",
+      "name": "暂停音效",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 679.657109375,
+       "y": 767.2095045166016
+      },
+      "observed": {
+       "region_change_fraction": 0.8496071829405163
+      }
+     },
+     {
+      "id": "reopen",
+      "name": "详情更多玩法",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 561.13125,
+       "y": 767.2095045166016
+      },
+      "observed": {
+       "region_change_fraction": 0.8937142857142857
+      }
+     },
+     {
+      "id": "close",
+      "name": "关闭菜单继续",
+      "scene": "detail",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 734.062421875,
+       "y": 224.77060650634766
+      },
+      "observed": {
+       "region_change_fraction": 0.9112857142857143
+      }
+     },
+     {
+      "id": "return",
+      "name": "返回后再进详情",
+      "scene": "feed-return",
+      "status": "passed",
+      "stage": "complete",
+      "locator": "canvas_point",
+      "dispatch": "sent",
+      "sent_events": 2,
+      "point": {
+       "x": 565.01734375,
+       "y": 626.2120642089844
+      },
+      "observed": {
+       "scene_after": "detail"
+      }
+     }
+    ],
+    "visuals": [
+     {
+      "scene": "feed",
+      "non_black_ratio": 0.994,
+      "center_non_black_ratio": 0.989,
+      "luma_mean": 157.4,
+      "luma_std": 55.2,
+      "effective_pixel_ratio": 2
+     },
+     {
+      "scene": "detail",
+      "non_black_ratio": 1,
+      "center_non_black_ratio": 1,
+      "luma_mean": 176.1,
+      "luma_std": 72,
+      "effective_pixel_ratio": 2
+     },
+     {
+      "scene": "feed-return",
+      "non_black_ratio": 0.994,
+      "center_non_black_ratio": 0.989,
+      "luma_mean": 158.3,
+      "luma_std": 55.3,
+      "effective_pixel_ratio": 2
+     },
+     {
+      "scene": "reenter-detail",
+      "non_black_ratio": 1,
+      "center_non_black_ratio": 1,
+      "luma_mean": 176.6,
+      "luma_std": 71.7,
+      "effective_pixel_ratio": 2
+     }
+    ],
+    "evidence": [
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-feed-init-804493909.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-feed-first-screen.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-01-2832432203.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-02-3386644378.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-03-1056720255.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-detail-1490982417.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-04-3999085097.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-05-627851612.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-06-135124384.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-07-1888351566.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-08-405570265.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-09-3688675760.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-10-3882047217.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-feed-return-4090063505.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-action-11-1672280261.png",
+     "/Users/liyang/Desktop/OnceMore/xiaozhan-out/glass-feed/dpr-2-reenter-detail-3628691514.png"
+    ]
+   }
+  ]
+ }
+}

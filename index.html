@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f9e3c2">
+    <title>再来一滴 · 接水挑战</title>
+    <link rel="icon" href="data:,">
+  </head>
+  <body>
+    <main id="game" aria-label="再来一滴 · 接水挑战">
+      <canvas width="1152" height="2048" aria-label="玻璃杯里的水正在上涨"></canvas>
+      <header>
+        <h1 id="title">谁溢出来谁洗碗</h1>
+        <p id="score"></p>
+      </header>
+      <div id="turn" role="status"></div>
+      <div id="tease" hidden></div>
+      <section id="controls">
+        <button id="action" class="primary" disabled>准备中…</button>
+        <p id="tip">每人至少接一滴</p>
+      </section>
+      <footer>
+        <button id="options">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg>
+          更多玩法
+        </button>
+        <button id="sound" aria-label="开启声音" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 9h4l5-4v14l-5-4H3z"/>
+            <path class="muted" d="m16 10 5 5m0-5-5 5"/>
+            <path class="audible" d="M16 8q4 4 0 8m3-11q7 7 0 14"/>
+          </svg>
+        </button>
+      </footer>
+      <dialog id="menu" aria-labelledby="menu-title">
+        <button id="close" aria-label="关闭并继续">×</button>
+        <h2 id="menu-title">再来一滴</h2>
+        <p id="history"></p>
+        <div class="modes">
+          <button data-mode="solo" aria-pressed="true">挑战 AI</button>
+          <button data-mode="duo" aria-pressed="false">双人同屏</button>
+        </div>
+        <p id="rules"></p>
+        <h3>输了就去…</h3>
+        <div id="tasks"></div>
+        <button class="primary" id="start">开始新挑战</button>
+      </dialog>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

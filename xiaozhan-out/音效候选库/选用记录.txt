@@ -1,0 +1,10 @@
+《再来一滴》音效候选与选用记录
+
+保存日期：2026-12-25
+试听编号对应文件见 试听.html 与 listen-norm/
+
+当前游戏选用：
+- 入水杯：A7 OpenGameArt 小溅 10 → xiaozhan/assets/drop.mp3
+- 溢出：B2 Kenney 水槽流水 3 → xiaozhan/assets/spill.mp3
+
+其余候选全部保留在本目录，未删除。

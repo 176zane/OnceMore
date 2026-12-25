@@ -1,0 +1,25 @@
+候选音效来源与授权
+
+Kenney Foley Sounds / Water
+- 来源：https://kenney.nl 与 gamesounds.xyz 上的 Kenney Sound Pack
+- 授权：CC0
+- 文件：kenney-drip1~4，kenney-sink1、kenney-sink3
+
+OpenGameArt: 40 CC0 water / splash / slime SFX
+- 作者：rubberduck
+- 页面：https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+- 授权：CC0
+- 文件：oga-bubble-02，oga-splash-01/06/09/10
+
+GitHub: engincanklmci/cozy-arcade-sfx
+- 页面：https://github.com/engincanklmci/cozy-arcade-sfx
+- 授权：CC0-1.0
+- 文件：cozy-splash.wav，cozy-pour.wav
+
+Mixkit
+- 页面：https://mixkit.co/free-sound-effects/water/
+- 授权：Mixkit Sound Effects Free License，可用于游戏，不可把素材单独再分发
+- 文件：Water splash 1311，Water drop splashes in cave 3179，Water bubble 1317，Pouring water to mug 1310，Bathroom sink water drip 1879，Pouring water in a glass 2826
+
+当前游戏内音效
+- current-drop.mp3 / current-spill.mp3：上一版本地合成，仅作对照

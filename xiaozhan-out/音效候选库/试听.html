@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>再来一滴 · 音效试听</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Noto Sans SC", sans-serif;
+      background: #f6efe4;
+      color: #4a2b18;
+    }
+    main { max-width: 860px; margin: 0 auto; padding: 28px 20px 48px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { line-height: 1.6; }
+    h2 { margin: 28px 0 12px; font-size: 20px; }
+    .card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px 16px;
+      align-items: center;
+      background: #fffaf2;
+      border: 1px solid #ead7bc;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .name { font-weight: 700; }
+    .meta { color: #7a5438; font-size: 14px; }
+    button {
+      border: 0;
+      border-radius: 999px;
+      background: #ff6a32;
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 10px 18px;
+      cursor: pointer;
+    }
+    button:hover { background: #ef5420; }
+    .note { font-size: 14px; color: #6d4a32; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>音效试听</h1>
+    <p>候选都保存在本目录。当前游戏已选用 A7 作为入水杯、B2 作为溢出。点播放可以再听一遍。音量已经大致对齐，方便比较。</p>
+    <p class="note">Kenney、OpenGameArt、GitHub 的 cozy-arcade-sfx 是 CC0。Mixkit 可免费用于游戏，但不能把素材单独再分发。</p>
+
+    <h2>水滴入水杯</h2>
+    <div id="drops"></div>
+
+    <h2>水溢出</h2>
+    <div id="spills"></div>
+  </main>
+  <script>
+    // 试听页只负责播放本地候选文件，不改游戏资源。
+    const drops = [
+      ["A0 当前合成音", "listen-norm/current-drop.mp3", "上一版我做的卡通入水声，0.28 秒"],
+      ["A1 Kenney 水滴 1", "listen-norm/kenney-drip1.mp3", "很短的真实水滴，偏亮，0.29 秒"],
+      ["A2 Kenney 水滴 2", "listen-norm/kenney-drip2.mp3", "更圆一点的短水滴，0.26 秒"],
+      ["A3 Kenney 水滴 3", "listen-norm/kenney-drip3.mp3", "带一点尾音的水滴，0.57 秒"],
+      ["A4 Kenney 水滴 4", "listen-norm/kenney-drip4.mp3", "更尖、更亮的水滴，0.76 秒"],
+      ["A5 OpenGameArt 气泡", "listen-norm/oga-bubble-02.mp3", "偏低的小气泡，0.36 秒"],
+      ["A6 OpenGameArt 小溅 09", "listen-norm/oga-splash-09.mp3", "短促小水花，0.36 秒"],
+      ["A7 OpenGameArt 小溅 10", "listen-norm/oga-splash-10.mp3", "另一条短水花，0.32 秒"],
+      ["A8 Mixkit 水杯气泡", "listen-norm/mixkit-bubble.mp3", "玻璃杯里的小气泡，0.42 秒"],
+      ["A9 Mixkit 洞穴水滴", "listen-norm/mixkit-drop-cave.mp3", "真实水滴，带回声，2.00 秒，连续落水可能偏长"],
+      ["A10 Mixkit 水槽滴水", "listen-norm/mixkit-sink-drip.mp3", "从 8 秒原素材截出的前 1.2 秒"],
+      ["A11 GitHub 卡通溅水", "listen-norm/cozy-splash.mp3", "CC0 游戏音效包里的短溅水，0.42 秒"]
+    ];
+    const spills = [
+      ["B0 当前合成音", "listen-norm/current-spill.mp3", "上一版我做的溢出声，0.98 秒"],
+      ["B1 Kenney 水槽流水 1", "listen-norm/kenney-sink1.mp3", "水流声，1.38 秒"],
+      ["B2 Kenney 水槽流水 3", "listen-norm/kenney-sink3.mp3", "另一条水流声，1.38 秒"],
+      ["B3 OpenGameArt 大溅水", "listen-norm/oga-splash-01.mp3", "更明显的泼溅，1.38 秒"],
+      ["B4 OpenGameArt 短溅水", "listen-norm/oga-splash-06.mp3", "短促泼溅，0.46 秒"],
+      ["B5 Mixkit 水花", "listen-norm/mixkit-splash.mp3", "真实水花，1.48 秒"],
+      ["B6 Mixkit 往杯子倒水", "listen-norm/mixkit-mug-pour.mp3", "倒水过程，4.60 秒，偏长"],
+      ["B7 Mixkit 往玻璃杯倒水", "listen-norm/mixkit-glass-pour.mp3", "从原素材截出的前 1.6 秒"],
+      ["B8 GitHub 卡通倒水", "listen-norm/cozy-pour.mp3", "CC0 游戏音效包里的短倒水，0.62 秒"]
+    ];
+
+    function render(list, rootId) {
+      const root = document.getElementById(rootId);
+      for (const [name, src, meta] of list) {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `<div><div class="name">${name}</div><div class="meta">${meta}</div></div>`;
+        const button = document.createElement("button");
+        button.textContent = "播放";
+        button.onclick = () => {
+          const audio = new Audio(src);
+          audio.play().catch((error) => {
+            button.textContent = "播放失败";
+            console.error(error);
+          });
+        };
+        card.appendChild(button);
+        root.appendChild(card);
+      }
+    }
+
+    render(drops, "drops");
+    render(spills, "spills");
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+ "ok": false,
+ "error": "目录 /Users/liyang/Desktop/OnceMore/xiaozhan-out/sfx-candidates/listen/xiaozhan 不存在",
+ "exit_code": 2,
+ "next": "换成互动内容所在的目录；要从头做互动内容，先用 template 生成参考模板，照着在工程目录里建"
+}

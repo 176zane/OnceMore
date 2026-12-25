@@ -1,0 +1,433 @@
+{
+ "ok": true,
+ "project": "/Users/liyang/Desktop/OnceMore/xiaozhan",
+ "kind": "h5",
+ "engine": "Canvas 2D",
+ "name": "再来一滴",
+ "orientation": "portrait",
+ "width": 720,
+ "height": 1560,
+ "files": 27,
+ "bytes": 4503490,
+ "uses_sdk": true,
+ "product_bytes": 4665319,
+ "product": "/Users/liyang/Desktop/OnceMore/xiaozhan/.douyin-interact-bridge-cli/build",
+ "errors": [],
+ "warnings": [
+  {
+   "rule": "api.escape",
+   "file": "dy-web-chunks/chunk-Z5MR6DOY.js",
+   "line": 705,
+   "message": "dy.createInnerAudioContext()：宿主对象跨函数传递，静态类型流未覆盖",
+   "fix": "按 sdk/policy/ 当前合同修改调用，保留能力探测与降级，并在目标设备验证"
+  },
+  {
+   "rule": "api.escape",
+   "file": "dy-web-chunks/index.js",
+   "line": 365,
+   "message": "document.createElement()：宿主对象跨函数传递，静态类型流未覆盖",
+   "fix": "按 sdk/policy/ 当前合同修改调用，保留能力探测与降级，并在目标设备验证"
+  },
+  {
+   "rule": "api.escape",
+   "file": "dy-web-chunks/index.js",
+   "line": 483,
+   "message": "document.createElement().getContext()：宿主对象跨函数传递，静态类型流未覆盖",
+   "fix": "按 sdk/policy/ 当前合同修改调用，保留能力探测与降级，并在目标设备验证"
+  }
+ ],
+ "timings": {
+  "source_check_ms": 137,
+  "convert_ms": 85,
+  "validate_ms": 118,
+  "container_probe_ms": 860,
+  "zip_ms": 61
+ },
+ "next": "把 warnings 逐条告诉用户；用 preview <工程目录> 在本地模拟器里预览，用 pack 打成互动内容包；复核 api_compatibility 的覆盖缺口与不确定调用，再进行真机验收",
+ "package": {
+  "zip_bytes": 4433662,
+  "ios_high_performance_mode": true,
+  "ios_high_performance_mode_plus": true,
+  "main": {
+   "unpacked_bytes": 4659104,
+   "compressed_bytes": 4427749,
+   "largest_files": [
+    {
+     "path": "assets/kitchen.png",
+     "unpacked_bytes": 588069,
+     "compressed_bytes": 588254
+    },
+    {
+     "path": "assets/left.png",
+     "unpacked_bytes": 502738,
+     "compressed_bytes": 502881
+    },
+    {
+     "path": "assets/left-won.png",
+     "unpacked_bytes": 484569,
+     "compressed_bytes": 484704
+    },
+    {
+     "path": "assets/left-lost.png",
+     "unpacked_bytes": 462574,
+     "compressed_bytes": 462648
+    },
+    {
+     "path": "assets/right.png",
+     "unpacked_bytes": 461366,
+     "compressed_bytes": 461509
+    }
+   ]
+  },
+  "subpackages": [
+   {
+    "name": "detail",
+    "root": "detail/",
+    "unpacked_bytes": 6215,
+    "compressed_bytes": 2481,
+    "largest_files": [
+     {
+      "path": "detail/dy-web-chunks/detail-JRZQLKA6.js",
+      "unpacked_bytes": 5981,
+      "compressed_bytes": 2267
+     },
+     {
+      "path": "detail/game.js",
+      "unpacked_bytes": 234,
+      "compressed_bytes": 214
+     }
+    ]
+   }
+  ]
+ },
+ "asset_budget": {
+  "version": 1,
+  "scope": "package_texture_inventory",
+  "packages": [
+   {
+    "name": "main",
+    "root": "",
+    "image_count": 9,
+    "decoded_rgba8_bytes": 13275824,
+    "estimated_texture_bytes": null,
+    "largest_images": [
+     {
+      "path": "assets/kitchen.png",
+      "width": 720,
+      "height": 1280,
+      "file_bytes": 588069,
+      "decoded_rgba8_bytes": 3686400,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/left-won.png",
+      "width": 494,
+      "height": 628,
+      "file_bytes": 484569,
+      "decoded_rgba8_bytes": 1240928,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/left-lost.png",
+      "width": 530,
+      "height": 584,
+      "file_bytes": 462574,
+      "decoded_rgba8_bytes": 1238080,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/left.png",
+      "width": 484,
+      "height": 628,
+      "file_bytes": 502738,
+      "decoded_rgba8_bytes": 1215808,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/right-tense.png",
+      "width": 487,
+      "height": 621,
+      "file_bytes": 422747,
+      "decoded_rgba8_bytes": 1209708,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/right.png",
+      "width": 474,
+      "height": 628,
+      "file_bytes": 461366,
+      "decoded_rgba8_bytes": 1190688,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/left-tense.png",
+      "width": 473,
+      "height": 628,
+      "file_bytes": 450377,
+      "decoded_rgba8_bytes": 1188176,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/right-lost.png",
+      "width": 473,
+      "height": 628,
+      "file_bytes": 447896,
+      "decoded_rgba8_bytes": 1188176,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     },
+     {
+      "path": "assets/right-won.png",
+      "width": 465,
+      "height": 601,
+      "file_bytes": 388505,
+      "decoded_rgba8_bytes": 1117860,
+      "estimated_gpu_bytes": null,
+      "assumption": "rgba8_decode_only"
+     }
+    ]
+   },
+   {
+    "name": "detail",
+    "root": "detail/",
+    "image_count": 0,
+    "decoded_rgba8_bytes": 0,
+    "estimated_texture_bytes": null,
+    "largest_images": []
+   }
+  ],
+  "unestimated": []
+ },
+ "language_compatibility": {
+  "status": "passed",
+  "profile": "douyin-portable-js-v1",
+  "policy_version": 1,
+  "code_sha256": "6517376c1e031c8a25416895151bb5a4a5645c1574596b65266f44c1f8df7796",
+  "device_validation": "not_verified",
+  "limitations": [
+   "动态参数及间接调用不能由静态检查完全确定",
+   "带 catch 的构造器调用仅标记待验证，不证明降级有效",
+   "仅检查已登记的语言差异，不替代真机验收"
+  ],
+  "findings": []
+ },
+ "container": {
+  "api_policy_version": 4,
+  "policy_sha256": "671cd6fa09b4c7151dcf8a7edfdc9faf4cdfb3a36d246c8ba4badae5eac968d1",
+  "status": "passed",
+  "environment": "node-vm",
+  "device_validation": "not_verified",
+  "node_version": "v20.18.0",
+  "v8_version": "11.3.244.8-node.23",
+  "language_policy_version": 1,
+  "coverage": "H5/JavaScript 模拟宿主启动、4 帧 Feed/3 帧详情；Canvas 分场景独立采样最多约 21 秒模拟时间，未驱动交互；帧回调和绘制调用不是设备出画证据",
+  "booted": true,
+  "ready_7001": true,
+  "feed_frames": 4,
+  "detail_frames": 3,
+  "draw_calls": 691,
+  "draw_2d_calls": 691,
+  "canvas_churn": {
+   "feed": {
+    "sampled_frames": 319,
+    "simulated_ms": 5124,
+    "limit_reason": "sampling_budget",
+    "created": 2,
+    "zeroed": 0,
+    "creation_frames": 1,
+    "peak_created_per_frame": 2
+   },
+   "detail": {
+    "sampled_frames": 315,
+    "simulated_ms": 5072,
+    "limit_reason": "sampling_budget",
+    "created": 0,
+    "zeroed": 0,
+    "creation_frames": 0,
+    "peak_created_per_frame": 0
+   },
+   "interaction_coverage": "not_driven"
+  },
+  "platform_ready": true,
+  "leaked_blob_files": 0,
+  "detail_triggered": true
+ },
+ "build_meta": {
+  "schema": 1,
+  "built_at": "2026-12-25T08:50:45Z",
+  "kind": "h5",
+  "engine": "h5-canvas",
+  "cli_version": "1.3.0",
+  "cli_channel": "release",
+  "cli_commit": "3fc411d",
+  "sdk_version": "3.0.0",
+  "sdk_sha256": "4df1d1d96708",
+  "h5_adapter_version": "0.1.0",
+  "h5_adapter_sha256": "4fbbedee762d",
+  "skill_version": "1.3.0",
+  "check_rules_version": 1,
+  "language_policy_version": 1
+ },
+ "canvas2d": {
+  "profile": "api-policy-v4",
+  "mapping": "references/canvas2d/canvas2d-compat.md",
+  "summary": "扫描 4 个 Canvas 2D 文件，发现 0 个错误、0 条提醒",
+  "apis": [],
+  "files": [
+   {
+    "file": "layer-cache.js",
+    "uses": [
+     "Canvas.getContext(2d)",
+     "CanvasRenderingContext2D.setTransform"
+    ]
+   },
+   {
+    "file": "main.js",
+    "uses": [
+     "Canvas.getContext(2d)",
+     "CanvasRenderingContext2D.fillRect",
+     "CanvasRenderingContext2D.fillText",
+     "CanvasRenderingContext2D.setTransform"
+    ]
+   },
+   {
+    "file": "render.js",
+    "uses": [
+     "Canvas.getContext(2d)",
+     "CanvasRenderingContext2D.setTransform"
+    ]
+   },
+   {
+    "file": "safe-layout.js",
+    "uses": [
+     "CanvasRenderingContext2D.fillText",
+     "CanvasRenderingContext2D.measureText"
+    ]
+   }
+  ]
+ },
+ "api_compatibility": {
+  "status": "requires_review",
+  "api_policy_version": 4,
+  "policy_sha256": "671cd6fa09b4c7151dcf8a7edfdc9faf4cdfb3a36d246c8ba4badae5eac968d1",
+  "evidence_snapshot": "2026-12-03",
+  "profile": "h5",
+  "target": "mobile",
+  "device_validation": "not_verified",
+  "static": {
+   "status": "requires_review",
+   "files_checked": 6,
+   "files_excluded": 1
+  },
+  "runtime": {
+   "status": "passed",
+   "environment": "node-vm",
+   "coverage": "H5/JavaScript 模拟宿主启动、4 帧 Feed/3 帧详情；Canvas 分场景独立采样最多约 21 秒模拟时间，未驱动交互；帧回调和绘制调用不是设备出画证据"
+  },
+  "findings": [
+   {
+    "rule": "api.escape",
+    "severity": "warning",
+    "decision": "requires_review",
+    "file": "dy-web-chunks/chunk-Z5MR6DOY.js",
+    "line": 705,
+    "column": 48,
+    "expression": "_a.call(player, soundFailed)",
+    "path": "dy.createInnerAudioContext()",
+    "operation": "argument",
+    "message": "宿主对象跨函数传递，静态类型流未覆盖",
+    "evidence": [
+     "static"
+    ]
+   },
+   {
+    "rule": "api.escape",
+    "severity": "warning",
+    "decision": "requires_review",
+    "file": "dy-web-chunks/index.js",
+    "line": 365,
+    "column": 1,
+    "expression": "__douyinInteractBridgeWin.document.body.appendChild(canvas)",
+    "path": "document.createElement()",
+    "operation": "argument",
+    "message": "宿主对象跨函数传递，静态类型流未覆盖",
+    "evidence": [
+     "static"
+    ]
+   },
+   {
+    "rule": "api.escape",
+    "severity": "warning",
+    "decision": "requires_review",
+    "file": "dy-web-chunks/index.js",
+    "line": 483,
+    "column": 5,
+    "expression": "active.render(ctx)",
+    "path": "document.createElement().getContext()",
+    "operation": "argument",
+    "message": "宿主对象跨函数传递，静态类型流未覆盖",
+    "evidence": [
+     "static"
+    ]
+   },
+   {
+    "rule": "api.probe",
+    "severity": "info",
+    "decision": "informational",
+    "file": "dy-web-chunks/index.js",
+    "line": 621,
+    "column": 16,
+    "expression": "typeof __douyinInteractBridgeWin.dy.loadFont",
+    "path": "dy.loadFont",
+    "operation": "get",
+    "message": "仅探测能力存在性",
+    "evidence": [
+     "static"
+    ]
+   },
+   {
+    "rule": "api.probe",
+    "severity": "info",
+    "decision": "informational",
+    "file": "dy-web-chunks/index.js",
+    "line": 622,
+    "column": 18,
+    "expression": "typeof __douyinInteractBridgeWin.FontFace",
+    "path": "window.FontFace",
+    "operation": "get",
+    "message": "仅探测能力存在性",
+    "evidence": [
+     "static"
+    ]
+   },
+   {
+    "rule": "api.probe",
+    "severity": "info",
+    "decision": "informational",
+    "file": "dy-web-chunks/index.js",
+    "line": 632,
+    "column": 5,
+    "expression": "typeof __douyinInteractBridgeWin.dy.setPreferredFramesPerSecond",
+    "path": "dy.setPreferredFramesPerSecond",
+    "operation": "get",
+    "message": "仅探测能力存在性",
+    "evidence": [
+     "static"
+    ]
+   }
+  ],
+  "total_findings": 6,
+  "limitations": [
+   "未执行代码分支、跨模块类型流、参数数值与移动真机环境未经验证",
+   "静态扫描不推导完整 DOM 合同；启动采样不代表全流程玩法或设备出画"
+  ]
+ },
+ "device_validation": "not_verified"
+}

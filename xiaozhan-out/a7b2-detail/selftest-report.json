@@ -1,0 +1,367 @@
+{
+  "ok": true,
+  "report": {
+    "acceptance": {
+      "animation_frame_observed": true,
+      "detail_delivered": true,
+      "detail_requested": false,
+      "entry_started": true,
+      "gameplay": "requires-playtest",
+      "iframe_loaded": true,
+      "screen_painted": true
+    },
+    "build": {
+      "adapter": "javascript-modules-v1",
+      "container_events": [
+        {
+          "event": "sceneChange",
+          "path": "game.js"
+        }
+      ],
+      "engine": "JavaScript / Canvas",
+      "entry": "game.js",
+      "language_compatibility": {
+        "code_sha256": "6517376c1e031c8a25416895151bb5a4a5645c1574596b65266f44c1f8df7796",
+        "device_validation": "not_verified",
+        "findings": [],
+        "limitations": [
+          "动态参数及间接调用不能由静态检查完全确定",
+          "带 catch 的构造器调用仅标记待验证，不证明降级有效",
+          "仅检查已登记的语言差异，不替代真机验收"
+        ],
+        "policy_version": 1,
+        "profile": "douyin-portable-js-v1",
+        "status": "passed"
+      },
+      "mode": "adapted-package",
+      "module_count": 7,
+      "patches": [
+        {
+          "path": "dy-web-chunks/chunk-Z5MR6DOY.js",
+          "rule": "route-sdk-and-global-calls"
+        },
+        {
+          "path": "dy-web-chunks/index.js",
+          "rule": "route-sdk-and-global-calls"
+        }
+      ],
+      "sdk_references": [],
+      "source_hash": "da49d2d6fa01aa8feab110ac5a0ee22aa8f0e6547ebcfe12dd8a164f889e9eda",
+      "warnings": [
+        "未声明 webPreview.assetRoots；保留包内全部资源和相对路径，不假设资源目录名为 assets。",
+        "Web 预览禁止互动内容发起网络请求，请使用包内资源。"
+      ],
+      "web_overrides": null
+    },
+    "calls": [
+      "[Web 适配] bootstrap → 浏览器平台适配已加载；操作日志见控制台，最近记录见 window.webPlatform.logs {}",
+      "[Web 适配] configuration → 按标准配置初始化浏览器平台 {\"entry\":\"game.js\",\"orientation\":\"portrait\",\"assetRoots\":[]}",
+      "[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}",
+      "[Web 适配] onShow → 注册浏览器事件监听 {}",
+      "[Web 适配] onHide → 注册浏览器事件监听 {}",
+      "[Web 适配] reportScene → 记录启动通知（仅本地） {\"costTime\":0,\"iframeElapsedMs\":32}",
+      "[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":true}",
+      "[Web 适配] createImage → new window.Image {}",
+      "[Web 适配] getLaunchOptionsSync → new URL(window.location.href).searchParams {\"query\":{\"safeArea\":\"{\\\"safeArea\\\":{\\\"left\\\":20,\\\"top\\\":108,\\\"right\\\":370,\\\"bottom\\\":814,\\\"width\\\":350,\\\"height\\\":706},\\\"avoidAreas\\\":[]}\"}}",
+      "[Web 适配] onTouchStart → canvas.addEventListener {\"eventName\":\"pointerdown\"}",
+      "[Web 适配] onTouchMove → canvas.addEventListener {\"eventName\":\"pointermove\"}",
+      "[Web 适配] onTouchEnd → canvas.addEventListener {\"eventName\":\"pointerup\"}",
+      "[Web 适配] onTouchCancel → canvas.addEventListener {\"eventName\":\"pointercancel\"}",
+      "[Web 适配] onWindowResize → 注册浏览器事件监听 {}",
+      "[Web 适配] setPreferredFramesPerSecond → 浏览器按显示器刷新率调度，指定帧率不生效 {\"requestedFps\":60}",
+      "[Web 适配] loadSubpackage → 使用已发布的本地分包资源 {\"name\":\"detail\"}",
+      "[Web 适配] ready → JS 入口执行完成",
+      "[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":false}",
+      "[Web 适配] archive.get → 本地模拟云档为空 {\"itemId\":\"web-preview:testappId\"}",
+      "[Web 适配] loadFont → 同步返回已加载的包内字体名 {\"path\":\"fonts/NotoSansSC-Subset.ttf\",\"loaded\":false}"
+    ],
+    "compatibility": [
+      {
+        "api": "reportScene",
+        "reason": "记录启动通知（仅本地）",
+        "status": "limited"
+      },
+      {
+        "api": "setPreferredFramesPerSecond",
+        "reason": "浏览器按显示器刷新率调度，指定帧率不生效",
+        "status": "limited"
+      },
+      {
+        "api": "archive.get",
+        "reason": "本地模拟云档为空",
+        "status": "limited"
+      }
+    ],
+    "environment": {
+      "api_policy_version": 4,
+      "device_validation": "not_verified",
+      "kind": "browser-simulator",
+      "language_policy_version": 1,
+      "language_profile": "douyin-portable-js-v1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+    },
+    "errors": [],
+    "first_frame_ms": 128,
+    "first_playable_frame_ms": 89,
+    "omitted_steps": 0,
+    "playable_to_7001_ms": -57,
+    "preview_feed_card_presented_ms": null,
+    "runtime_performance": {
+      "schema_version": 1,
+      "source": "simulator_runtime_log",
+      "identity": "unverified",
+      "events": [
+        {
+          "schema_version": 1,
+          "event": "runtime_boot",
+          "start": "runtime_boot",
+          "clock": "wall",
+          "elapsed_ms": 0,
+          "at_unix_ms": 1798188673923
+        },
+        {
+          "schema_version": 1,
+          "event": "runtime_start_returned",
+          "start": "runtime_boot",
+          "clock": "wall",
+          "elapsed_ms": 2,
+          "at_unix_ms": 1798188673925
+        },
+        {
+          "schema_version": 1,
+          "event": "runtime_boot",
+          "start": "runtime_boot",
+          "clock": "wall",
+          "elapsed_ms": 0,
+          "at_unix_ms": 1798188673929
+        },
+        {
+          "schema_version": 1,
+          "event": "runtime_start_returned",
+          "start": "runtime_boot",
+          "clock": "wall",
+          "elapsed_ms": 12,
+          "at_unix_ms": 1798188673941
+        },
+        {
+          "schema_version": 1,
+          "event": "first_draw_call",
+          "start": "runtime_boot",
+          "clock": "wall",
+          "elapsed_ms": 30,
+          "at_unix_ms": 1798188673959
+        },
+        {
+          "schema_version": 1,
+          "event": "ready_callback",
+          "start": "runtime_boot",
+          "clock": "wall",
+          "elapsed_ms": 57,
+          "at_unix_ms": 1798188673986
+        }
+      ],
+      "incidents": [],
+      "omitted_incidents": 0,
+      "omitted_events": 0,
+      "unavailable": {
+        "anr": "目标进程日志不能覆盖系统 ANR 记录",
+        "battery_current": "未请求或未提供设备电池电流",
+        "battery_state": "未请求或未提供设备电池状态",
+        "battery_voltage": "未请求或未提供设备电池电压",
+        "cpu_series": "未请求或未提供 Android 进程 CPU 时序",
+        "cpu_usage": "未提供 Android 进程和系统 CPU 快照",
+        "devfreq": "未请求或未提供设备频率采样",
+        "frame_rate": "整屏呈现帧率未接入；选定 Surface 数据见 surface",
+        "gpu_usage": "未请求或未提供 Android KGSL GPU 采样",
+        "host_feed_presented": "宿主出卡事件未接入",
+        "input_dispatch": "未采集到 H5 输入派发事件",
+        "input_to_visual_feedback": "触摸和呈现事件未接入",
+        "java_fatal_log": "未完整采集 Android 目标进程 Java 致命异常日志",
+        "memory": "未请求或未提供 Android 进程内存",
+        "memory_breakdown": "未请求或未提供 Android 进程内存分类",
+        "native_crash": "目标进程日志不能覆盖系统原生崩溃记录",
+        "raf_callback_interval": "未采集到 H5 动画帧回调间隔",
+        "screen_presented": "首次屏幕实际出画事件未接入",
+        "surface_present_rate": "未请求或未提供 Android Surface 呈现采样",
+        "thermal_state": "未请求或未提供设备热状态"
+      }
+    },
+    "scene_7001_count": 1,
+    "scene_7001_mode": "explicit",
+    "scene_7001_ms": 32,
+    "scene_7001_to_preview_feed_card_ms": null,
+    "screen_painted": true,
+    "started": true,
+    "steps": [
+      {
+        "at": "2026-12-25T08:51:13.196Z",
+        "label": "下载互动内容包",
+        "phase": "input"
+      },
+      {
+        "at": "2026-12-25T08:51:13.252Z",
+        "label": "下载完成，耗时 56 ms",
+        "phase": "timing"
+      },
+      {
+        "at": "2026-12-25T08:51:13.252Z",
+        "label": "正在解析互动内容包",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.327Z",
+        "label": "校验 ZIP 与输入指纹",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.333Z",
+        "label": "解压 ZIP",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.356Z",
+        "label": "解压完成，耗时 23 ms",
+        "phase": "timing"
+      },
+      {
+        "at": "2026-12-25T08:51:13.357Z",
+        "label": "识别引擎与项目配置",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.630Z",
+        "label": "解析本地模块、资源和平台调用",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.694Z",
+        "label": "编译模块 1/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.711Z",
+        "label": "编译模块 2/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.727Z",
+        "label": "编译模块 3/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.740Z",
+        "label": "编译模块 4/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.744Z",
+        "label": "编译模块 5/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.757Z",
+        "label": "编译模块 6/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.825Z",
+        "label": "编译模块 7/7",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.825Z",
+        "label": "生成 Web 入口",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.828Z",
+        "label": "编译完成，耗时 472 ms",
+        "phase": "timing"
+      },
+      {
+        "at": "2026-12-25T08:51:13.828Z",
+        "label": "生成文件已就绪",
+        "phase": "compiling"
+      },
+      {
+        "at": "2026-12-25T08:51:13.829Z",
+        "label": "正在发布预览资源",
+        "phase": "publishing"
+      },
+      {
+        "at": "2026-12-25T08:51:13.895Z",
+        "label": "正在打开互动",
+        "phase": "loading"
+      },
+      {
+        "at": "2026-12-25T08:51:13.897Z",
+        "label": "iframe 开始加载",
+        "phase": "runtime"
+      },
+      {
+        "at": "2026-12-25T08:51:13.943Z",
+        "label": "详情事件已调用互动内容监听器",
+        "phase": "runtime"
+      },
+      {
+        "at": "2026-12-25T08:51:13.946Z",
+        "label": "收到互动内容入口就绪信号",
+        "phase": "runtime"
+      },
+      {
+        "at": "2026-12-25T08:51:13.946Z",
+        "label": "iframe 文档已加载",
+        "phase": "runtime"
+      },
+      {
+        "at": "2026-12-25T08:51:14.046Z",
+        "label": "屏幕画布画出了内容",
+        "phase": "runtime"
+      },
+      {
+        "at": "2026-12-25T08:51:14.047Z",
+        "label": "观察到首个动画帧回调",
+        "phase": "runtime"
+      }
+    ],
+    "unsupported_api": [],
+    "viewport_resizes": [],
+    "warnings": []
+  },
+  "warnings": null,
+  "selftest": {
+    "environment": {
+      "api_policy_version": 4,
+      "browser": "Chrome/159.0.8154.113",
+      "device_validation": "not_verified",
+      "js_version": "15.9.128.73",
+      "kind": "headless-browser-simulator",
+      "language_policy_version": 1,
+      "language_profile": "douyin-portable-js-v1",
+      "policy_sha256": "671cd6fa09b4c7151dcf8a7edfdc9faf4cdfb3a36d246c8ba4badae5eac968d1",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+    },
+    "stability": "passed",
+    "observation_ms": 1500,
+    "cli_version": "1.3.0",
+    "cli_commit": "3fc411d",
+    "finished_at": "2026-12-25T08:51:18Z",
+    "device_pixel_ratio": 1,
+    "startup": "passed",
+    "round_trip": "not_covered",
+    "actions": "not_covered",
+    "visuals": [
+      {
+        "scene": "detail",
+        "non_black_ratio": 0.994,
+        "center_non_black_ratio": 0.992,
+        "luma_mean": 163.7,
+        "luma_std": 53.9,
+        "effective_pixel_ratio": 1
+      }
+    ],
+    "evidence": [
+      "/Users/liyang/Desktop/OnceMore/xiaozhan-out/a7b2-detail/dpr-1-detail-init-3087483407.png"
+    ]
+  }
+}
