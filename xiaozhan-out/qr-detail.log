@@ -1,0 +1,72 @@
+{"level":"info","text":"下载完成，耗时 47 ms","at":"2026-12-25T09:12:02.473Z"}
+{"level":"info","text":"[编译] 校验 ZIP 与输入指纹","at":"2026-12-25T09:12:02.522Z"}
+{"level":"info","text":"[编译] 解压 ZIP","at":"2026-12-25T09:12:02.531Z"}
+{"level":"info","text":"解压完成，耗时 24 ms","at":"2026-12-25T09:12:02.555Z"}
+{"level":"info","text":"[编译] 识别引擎与项目配置","at":"2026-12-25T09:12:02.555Z"}
+{"level":"info","text":"[编译] 解析本地模块、资源和平台调用","at":"2026-12-25T09:12:02.765Z"}
+{"level":"info","text":"[编译] 编译模块 1/7","at":"2026-12-25T09:12:02.789Z"}
+{"level":"info","text":"[编译] 编译模块 2/7","at":"2026-12-25T09:12:02.793Z"}
+{"level":"info","text":"[编译] 编译模块 3/7","at":"2026-12-25T09:12:02.805Z"}
+{"level":"info","text":"[编译] 编译模块 4/7","at":"2026-12-25T09:12:02.815Z"}
+{"level":"info","text":"[编译] 编译模块 5/7","at":"2026-12-25T09:12:02.819Z"}
+{"level":"info","text":"[编译] 编译模块 6/7","at":"2026-12-25T09:12:02.823Z"}
+{"level":"info","text":"[编译] 编译模块 7/7","at":"2026-12-25T09:12:02.876Z"}
+{"level":"info","text":"[编译] 生成 Web 入口","at":"2026-12-25T09:12:02.877Z"}
+{"level":"info","text":"编译完成，耗时 325 ms","at":"2026-12-25T09:12:02.880Z"}
+{"level":"info","text":"[编译] 生成文件已就绪","at":"2026-12-25T09:12:02.880Z"}
+{"level":"info","text":"iframe 开始加载","at":"2026-12-25T09:12:02.939Z"}
+{"level":"info","text":"[Web 适配] bootstrap → 浏览器平台适配已加载；操作日志见控制台，最近记录见 window.webPlatform.logs {}","at":"2026-12-25T09:12:02.956Z"}
+{"level":"info","text":"[模拟器容器事件] 已注册 safeAreaChange","at":"2026-12-25T09:12:02.956Z"}
+{"level":"info","text":"[Web 适配] configuration → 按标准配置初始化浏览器平台 {\"entry\":\"game.js\",\"orientation\":\"portrait\",\"assetRoots\":[]}","at":"2026-12-25T09:12:02.957Z"}
+{"level":"info","text":"[dy-perf] {\"schema_version\":1,\"event\":\"runtime_boot\",\"start\":\"runtime_boot\",\"clock\":\"wall\",\"elapsed_ms\":0,\"at_unix_ms\":1798189922957}","at":"2026-12-25T09:12:02.957Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.959Z"}
+{"level":"info","text":"[模拟器容器事件] 已注册 sceneChange","at":"2026-12-25T09:12:02.960Z"}
+{"level":"info","text":"[Web 适配] onShow → 注册浏览器事件监听 {}","at":"2026-12-25T09:12:02.960Z"}
+{"level":"info","text":"[Web 适配] onHide → 注册浏览器事件监听 {}","at":"2026-12-25T09:12:02.960Z"}
+{"level":"info","text":"[dy-perf] {\"schema_version\":1,\"event\":\"runtime_start_returned\",\"start\":\"runtime_boot\",\"clock\":\"wall\",\"elapsed_ms\":3,\"at_unix_ms\":1798189922960}","at":"2026-12-25T09:12:02.960Z"}
+{"level":"info","text":"[Web 适配] reportScene → 记录启动通知（仅本地） {\"costTime\":1,\"iframeElapsedMs\":25}","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[dy] 启动通知已发送","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[dy-perf] {\"schema_version\":1,\"event\":\"runtime_boot\",\"start\":\"runtime_boot\",\"clock\":\"wall\",\"elapsed_ms\":0,\"at_unix_ms\":1798189922964}","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[模拟器容器事件] 已注册 sceneChange","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[Web 适配] onShow → 注册浏览器事件监听 {}","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[Web 适配] onHide → 注册浏览器事件监听 {}","at":"2026-12-25T09:12:02.964Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.965Z"}
+{"level":"info","text":"[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":true}","at":"2026-12-25T09:12:02.966Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.966Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.966Z"}
+{"level":"info","text":"[Web 适配] getLaunchOptionsSync → new URL(window.location.href).searchParams {\"query\":{\"safeArea\":\"{\\\"safeArea\\\":{\\\"left\\\":20,\\\"top\\\":108,\\\"right\\\":370,\\\"bottom\\\":814,\\\"width\\\":350,\\\"height\\\":706},\\\"avoidAreas\\\":[]}\"}}","at":"2026-12-25T09:12:02.968Z"}
+{"level":"info","text":"[Web 适配] onTouchStart → canvas.addEventListener {\"eventName\":\"pointerdown\"}","at":"2026-12-25T09:12:02.971Z"}
+{"level":"info","text":"[Web 适配] onTouchMove → canvas.addEventListener {\"eventName\":\"pointermove\"}","at":"2026-12-25T09:12:02.971Z"}
+{"level":"info","text":"[Web 适配] onTouchEnd → canvas.addEventListener {\"eventName\":\"pointerup\"}","at":"2026-12-25T09:12:02.971Z"}
+{"level":"info","text":"[Web 适配] onTouchCancel → canvas.addEventListener {\"eventName\":\"pointercancel\"}","at":"2026-12-25T09:12:02.971Z"}
+{"level":"info","text":"[Web 适配] onWindowResize → 注册浏览器事件监听 {}","at":"2026-12-25T09:12:02.971Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.972Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.972Z"}
+{"level":"log","text":"[adapter] 屏幕 390x844 @1，竖屏，宿主 web web ","at":"2026-12-25T09:12:02.972Z"}
+{"level":"info","text":"[Web 适配] setPreferredFramesPerSecond → 浏览器按显示器刷新率调度，指定帧率不生效 {\"requestedFps\":60}","at":"2026-12-25T09:12:02.974Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.974Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] createImage → new window.Image {}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] loadSubpackage → 使用已发布的本地分包资源 {\"name\":\"detail\"}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[dy-perf] {\"schema_version\":1,\"event\":\"runtime_start_returned\",\"start\":\"runtime_boot\",\"clock\":\"wall\",\"elapsed_ms\":11,\"at_unix_ms\":1798189922975}","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] ready → JS 入口执行完成","at":"2026-12-25T09:12:02.975Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.980Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:02.980Z"}
+{"level":"info","text":"[dy-perf] {\"schema_version\":1,\"event\":\"first_draw_call\",\"start\":\"runtime_boot\",\"clock\":\"wall\",\"elapsed_ms\":19,\"at_unix_ms\":1798189922983}","at":"2026-12-25T09:12:02.983Z"}
+{"level":"info","text":"[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":false}","at":"2026-12-25T09:12:02.984Z"}
+{"level":"info","text":"[Web 适配] createCanvas → document.createElement(\"canvas\") {\"main\":false}","at":"2026-12-25T09:12:03.000Z"}
+{"level":"info","text":"[dy] 首个可交互帧 40 ms","at":"2026-12-25T09:12:03.004Z"}
+{"level":"info","text":"[dy-perf] {\"schema_version\":1,\"event\":\"ready_callback\",\"start\":\"runtime_boot\",\"clock\":\"wall\",\"elapsed_ms\":40,\"at_unix_ms\":1798189923004}","at":"2026-12-25T09:12:03.004Z"}
+{"level":"info","text":"[Web 适配] archive.get → 本地模拟云档为空 {\"itemId\":\"web-preview:testappId\"}","at":"2026-12-25T09:12:03.010Z"}
+{"level":"info","text":"[Web 适配] loadFont → 同步返回已加载的包内字体名 {\"path\":\"fonts/NotoSansSC-Subset.ttf\",\"loaded\":false}","at":"2026-12-25T09:12:03.010Z"}
+{"level":"info","text":"[模拟器容器事件] 已下发 safeAreaChange","at":"2026-12-25T09:12:03.013Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:03.233Z"}
+{"level":"info","text":"[Web 适配] getSystemInfoSync → 读取画布容器尺寸与 window.devicePixelRatio {\"windowWidth\":390,\"windowHeight\":844,\"screenWidth\":390,\"screenHeight\":844,\"pixelRatio\":1,\"platform\":\"web\",\"system\":\"MacIntel\",\"language\":\"zh-CN\",\"SDKVersion\":\"web\",\"safeArea\":{\"left\":20,\"top\":108,\"right\":370,\"bottom\":814,\"width\":350,\"height\":706},\"avoidAreas\":[]}","at":"2026-12-25T09:12:03.233Z"}

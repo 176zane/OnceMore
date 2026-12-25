@@ -1,6 +1,6 @@
 // 两个场景共用对局画面和按钮。更多玩法的去向由各自场景决定。
 import { drawButton, drawWorld, hit, roundRect } from './render.js'
-import { act, hud, session, toggleSound } from './session.js'
+import { act, hud, session, toggleSound, unlockAudio } from './session.js'
 
 export function playLayout(app) {
   const footer = app.placeCenteredHitbox({
@@ -49,6 +49,8 @@ export function createTap() {
 }
 
 export function playTap(layout, point, more) {
+  // 第一次点按先解锁音频，再处理关水、菜单或喇叭。默认开声也要等这一下。
+  unlockAudio()
   if (hit(layout.sound, point)) return toggleSound()
   if (hit(layout.options, point)) return more()
   // 仍可轻触场景关水，但交接、重开必须点明确按钮以免误操作。

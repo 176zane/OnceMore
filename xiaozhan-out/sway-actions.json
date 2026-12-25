@@ -1,13 +1,13 @@
 {
   "steps": [
-    {"id":"feed-sound","name":"开声","scene":"feed","canvas_point":{"x":0.685,"y":0.81},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.65,"y":0.791,"width":0.07,"height":0.04,"min_fraction":0.35}}},
+    {"id":"feed-sound","name":"默认开声后点喇叭关闭","scene":"feed","canvas_point":{"x":0.685,"y":0.81},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.65,"y":0.791,"width":0.07,"height":0.04,"min_fraction":0.35}}},
     {"id":"feed-stop","name":"关水等待水滴","scene":"feed","canvas_point":{"x":0.5,"y":0.68},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.32,"y":0.659,"width":0.36,"height":0.04,"min_fraction":0.23}}},
     {"id":"more","name":"更多玩法打开详情菜单","scene":"feed","canvas_point":{"x":0.41,"y":0.81},"gesture":{"type":"tap"},"expect":{"scene":"detail"}},
     {"id":"duo","name":"选双人","scene":"detail","canvas_point":{"x":0.7,"y":0.355},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.55,"y":0.322,"width":0.31,"height":0.065,"min_fraction":0.45}}},
     {"id":"task","name":"选倒垃圾","scene":"detail","canvas_point":{"x":0.7,"y":0.623},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.55,"y":0.599,"width":0.31,"height":0.048,"min_fraction":0.45}}},
     {"id":"start","name":"双人开局","scene":"detail","canvas_point":{"x":0.5,"y":0.82},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.32,"y":0.33,"width":0.36,"height":0.06,"min_fraction":0.45}}},
     {"id":"duo-stop","name":"双人关水","scene":"detail","canvas_point":{"x":0.5,"y":0.765},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.315,"y":0.742,"width":0.37,"height":0.043,"min_fraction":0.23}}},
-    {"id":"mute","name":"暂停音效","scene":"detail","canvas_point":{"x":0.705,"y":0.898},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.67,"y":0.879,"width":0.069,"height":0.04,"min_fraction":0.35}}},
+    {"id":"mute","name":"再点喇叭重新开声","scene":"detail","canvas_point":{"x":0.705,"y":0.898},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.67,"y":0.879,"width":0.069,"height":0.04,"min_fraction":0.35}}},
     {"id":"reopen","name":"详情更多玩法","scene":"detail","canvas_point":{"x":0.4,"y":0.898},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.32,"y":0.33,"width":0.36,"height":0.06,"min_fraction":0.45}}},
     {"id":"close","name":"关闭菜单继续","scene":"detail","canvas_point":{"x":0.845,"y":0.253},"gesture":{"type":"tap"},"expect":{"region_change":{"x":0.32,"y":0.33,"width":0.36,"height":0.06,"min_fraction":0.45}}},
     {"id":"return","name":"返回后再进详情","scene":"feed-return","canvas_point":{"x":0.41,"y":0.81},"gesture":{"type":"tap"},"expect":{"scene":"detail"}}

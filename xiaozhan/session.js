@@ -13,8 +13,11 @@ export const session = {
   time: 0,
   images: null,
   recorded: false,
-  soundOn: false,
+  // 默认开声。喇叭只负责关掉或重新打开，关水、重开、切页都不改这个偏好。
+  soundOn: true,
   soundError: false,
+  // 平台要求第一次点按之后才能出声。未解锁前即使默认开声也不播放。
+  audioUnlocked: false,
   // Feed 不展示业务弹窗。这枚一次性标记只在点“更多玩法”切入详情时消费。
   openOptions: false,
 }
@@ -63,8 +66,13 @@ function soundFailed(error) {
   console.warn('[音效] 播放失败，可点击喇叭重试', error)
 }
 
+// 任意一次有效点按都算作用户手势，之后落水和溢出才能按默认开声播放。
+export function unlockAudio() {
+  session.audioUnlocked = true
+}
+
 function playClip(src) {
-  if (!session.soundOn) return
+  if (!session.soundOn || !session.audioUnlocked) return
   try {
     // 复用同一条音轨，避免每次落水都新建播放器。
     if (!clips[src]) {
@@ -82,8 +90,9 @@ function playClip(src) {
   }
 }
 
-// 默认静音，只有喇叭可以改变设置。关水、重开、换模式及切页都不自动开声。
+// 默认开声，只有喇叭可以关掉或重新打开。关水、重开、换模式及切页都不改这个设置。
 export function toggleSound() {
+  unlockAudio()
   session.soundError = false
   session.soundOn = !session.soundOn
   if (session.soundOn) {

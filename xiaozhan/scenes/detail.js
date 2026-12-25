@@ -1,6 +1,6 @@
 import { drawButton, hit } from '../render.js'
 import { createTap, drawPlay, pill, playLayout, playTap, text } from '../play.js'
-import { TASKS, session, startRound, tick } from '../session.js'
+import { TASKS, session, startRound, tick, unlockAudio } from '../session.js'
 
 // 整张菜单作为一个安全区块定位，子项绘制和命中共用同一批矩形。
 function menuLayout(app) {
@@ -83,6 +83,8 @@ export function createScene() {
     },
     onPointer(type, point) {
       if (!session.images || !tap.accept(app, type, point)) return
+      // 选单里的点按同样算第一次手势，避免开局后第一滴水仍被平台静音拦住。
+      unlockAudio()
       // 选单打开期间暂停帧循环，选中、关闭和开局均需主动唤醒重绘。
       app.invalidate()
       if (!selection) return playTap(layout, point, openMenu)
