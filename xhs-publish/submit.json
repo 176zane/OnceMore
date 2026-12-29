@@ -1,0 +1,12 @@
+{
+  "appName": "再来一滴",
+  "slogan": "关水接住最后一滴",
+  "iconFileId": "red_skill_tool_image/qQAC3J3P_G5UB7zQPO9KYbX_0iQS1WHWeAotKOy5dWtFAGg.png",
+  "coverFileId": "red_skill_tool_image/gG3xJxXaTEu1wzyRgKv6IDIJ9XfmPHmkBIO0_i5gRqXg5DU.png",
+  "version": "1.0.0",
+  "pkgFileId": "red_app/2f9Ag6OVwOcGKGoffT9Ub5u7QmCqkxen57AnJeYimuqLUOY.zip",
+  "md5": "316aee79ed67aa1e579b797fcc262aa9",
+  "categories": ["casual_game"],
+  "authorizations": [],
+  "paySetting": { "payMode": 0 }
+}
